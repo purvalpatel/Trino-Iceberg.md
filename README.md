@@ -66,8 +66,8 @@ fs.native-s3.enabled=true
 s3.endpoint=https://your.s3.URL
 s3.region=us-east-1
 s3.path-style-access=true
-s3.aws-access-key=0B3DEAN861FNUCZ5G1TF6G1WT
-s3.aws-secret-key=_pUoEc4IqCbYX2LC87w7KU8Kfjg11gK83id50A408
+s3.aws-access-key=xxxxxxxxxxxxxxxx
+s3.aws-secret-key=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/xxxxxx
 ```
 
 ### Connect Trino CLI:
